@@ -28,7 +28,7 @@
   "related_identifiers": [
     {
       "identifier": "https://github.com/harmotus/secure-login-one",
-      "relation": "isrelatedto",
+      "relation": "references",
       "scheme": "url",
       "resource_type": "software"
     }
