@@ -8,8 +8,7 @@
   ],
   "description": "<p>A secure login where the user's private key is never hosted on servers or the user's online devices (this project can also be used as a form of two-factor authentication (2FA) where the user's private key is never hosted on servers), using a 108-character case-sensitive random code and bidirectional QR code exchange.</p>",
   "access_right": "open",
-  "license": "MIT",
-  "language": "eng",
+  "license": "mit",
   "keywords": [
     "2fa",
     "authentication",
